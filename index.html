@@ -44,13 +44,13 @@ h1,h2,h3,.display{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight
 .btn.ghost{background:transparent;color:var(--tx);border-color:#444}
 /* header */
 header{position:sticky;top:0;z-index:50;background:rgba(10,10,10,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:84px;gap:1rem}
+.nav{display:flex;align-items:center;justify-content:space-between;height:92px;gap:1rem}
 .brand{display:flex;align-items:center;gap:.6rem}
-.brand img{height:64px;width:64px;display:block;object-fit:cover}
-.logo{position:relative;display:block;flex:none;border-radius:6px;overflow:hidden;isolation:isolate;animation:glow 5s ease-out infinite}
-.logo:after{content:"";position:absolute;inset:-20% auto -20% 0;width:45%;background:linear-gradient(100deg,transparent 0,rgba(255,255,255,.08) 30%,rgba(255,220,180,.85) 50%,rgba(255,255,255,.08) 70%,transparent 100%);transform:translateX(-160%) skewX(-18deg);mix-blend-mode:screen;animation:raio 5s cubic-bezier(.23,1,.32,1) infinite;pointer-events:none}
-@keyframes raio{0%{transform:translateX(-160%) skewX(-18deg)}16%,100%{transform:translateX(340%) skewX(-18deg)}}
-@keyframes glow{0%,100%{box-shadow:0 0 0 rgba(255,106,19,0)}6%{box-shadow:0 0 18px rgba(255,106,19,.55)}22%{box-shadow:0 0 0 rgba(255,106,19,0)}}
+.brand img{height:76px;width:auto;display:block;animation:glow 5s ease-out infinite}
+.logo{position:relative;display:block;flex:none}
+.logo:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 40%,rgba(255,236,210,.95) 50%,transparent 60%) no-repeat;background-size:250% 100%;background-position:150% 0;-webkit-mask:url(img/logo-ricardo-araujo-transp.webp) center/100% 100% no-repeat;mask:url(img/logo-ricardo-araujo-transp.webp) center/100% 100% no-repeat;animation:raio 5s cubic-bezier(.23,1,.32,1) infinite;pointer-events:none}
+@keyframes raio{0%{background-position:150% 0}16%,100%{background-position:-50% 0}}
+@keyframes glow{0%,100%{filter:drop-shadow(0 0 0 rgba(255,106,19,0))}6%{filter:drop-shadow(0 0 10px rgba(255,106,19,.7))}22%{filter:drop-shadow(0 0 0 rgba(255,106,19,0))}}
 .brand b{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1;font-size:1.3rem;white-space:nowrap;letter-spacing:.04em}
 .brand small{display:block;color:var(--o);font-family:system-ui,sans-serif;font-size:.62rem;letter-spacing:.22em;font-weight:700}
 nav ul{display:flex;gap:2rem;list-style:none}
@@ -137,7 +137,7 @@ footer{border-top:1px solid var(--line);padding:2.5rem 0;color:var(--mut);font-s
 /* reveal */
 /* ===== polish (motion & detalhes) ===== */
 :root{--ease-out:cubic-bezier(.23,1,.32,1);--ease-io:cubic-bezier(.77,0,.175,1);interpolate-size:allow-keywords}
-html{scroll-behavior:smooth;scroll-padding-top:92px;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:100px;-webkit-text-size-adjust:100%}
 body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;-webkit-tap-highlight-color:transparent}
 ::selection{background:var(--o);color:#0a0a0a}
 h1,h2,h3{text-wrap:balance}
@@ -222,9 +222,9 @@ nav a{white-space:nowrap}
 @media(max-width:1180px){nav ul{gap:1.1rem}nav a{font-size:.72rem;letter-spacing:.06em}}
 @media(max-width:1000px){
  .burger{display:block}
- .nav{height:76px}
- .brand img{width:56px;height:56px}
- nav{position:absolute;left:0;right:0;top:76px;background:#0a0a0a;border-bottom:1px solid var(--line);display:none}
+ .nav{height:80px}
+ .brand img{height:60px}
+ nav{position:absolute;left:0;right:0;top:80px;background:#0a0a0a;border-bottom:1px solid var(--line);display:none}
  nav.open{display:block}
  nav ul{flex-direction:column;gap:0;padding:.5rem 4%}
  nav a{display:block;padding:1rem 0;border-bottom:1px solid var(--line)}
@@ -279,7 +279,7 @@ nav a{white-space:nowrap}
 <header>
  <div class="wrap nav">
   <a class="brand" href="#inicio" aria-label="Ricardo Araujo Personal Trainer – início">
-   <span class="logo"><img src="img/logo-ricardo-araujo.webp" width="64" height="64" alt="Logo Ricardo Araujo Personal Trainer"></span>
+   <span class="logo"><img src="img/logo-ricardo-araujo-transp.webp" width="292" height="200" alt="Logo Ricardo Araujo Personal Trainer"></span>
    <b>Ricardo Araujo<small>PERSONAL TRAINER</small></b>
   </a>
   <button class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span></button>
