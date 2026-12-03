@@ -210,6 +210,12 @@ nav.open{animation:menuin .22s var(--ease-out)}
 .gal-grid img,.gal-grid video{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:center 20%;display:block;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
 .gal-grid figure{position:relative}
 .gal-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:2rem .9rem .8rem;border-radius:0 0 var(--r) var(--r);background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.col-grid{display:grid;grid-template-columns:3fr 5fr;gap:1rem;margin-top:2.4rem}
+.col-grid figure{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.col-grid figure:first-child{aspect-ratio:3/4}
+.col-grid img{width:100%;height:100%;object-fit:cover;display:block}
+.col-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:2rem .9rem .8rem;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+@media(max-width:720px){.col-grid{grid-template-columns:1fr}.col-grid figure:last-child{aspect-ratio:4/3}}
 .gal-sub{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:1.6rem;margin:3rem 0 -1rem}
 @media(max-width:980px){.ba-grid,.gal-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:700px){
@@ -407,6 +413,13 @@ nav ul{gap:1.6rem}
  </div>
 </section>
 
+<section id="aulas-coletivas">
+ <div class="wrap">
+  <div class="center rv"><span class="eyebrow">Aulas coletivas</span><h2>Treino em grupo, <span class="o">energia lá em cima.</span></h2></div>
+  <div class="col-grid rv"><figure><img src="img/aula-coletiva-grupo.webp" width="750" height="1000" loading="lazy" decoding="async" alt="Aula coletiva com o personal trainer Ricardo Araujo e turma de alunas em Pernambuco"><figcaption>Turma de alunas</figcaption></figure><figure><img src="img/aula-coletiva-selfie.webp" width="1000" height="742" loading="lazy" decoding="async" alt="Selfie do personal trainer Ricardo Araujo com a turma da aula coletiva"><figcaption>Aula coletiva</figcaption></figure></div>
+ </div>
+</section>
+
 <section id="galeria">
  <div class="wrap">
   <div class="center rv"><span class="eyebrow">Galeria</span><h2>Treinos <span class="o">em ação</span></h2></div>
@@ -461,7 +474,7 @@ nav ul{gap:1.6rem}
 <noscript><style>.rv{opacity:1;transform:none;filter:none}</style></noscript>
 <script>
 (function(){
-var grp=document.querySelectorAll(".cards,.ba-grid,.gal-grid,.steps,.aval-fotos");grp.forEach(function(g){g.classList.remove("rv");[].forEach.call(g.children,function(c,i){c.classList.add("rv");c.style.setProperty("--d",Math.min(i,5)*70+"ms")})});
+var grp=document.querySelectorAll(".cards,.ba-grid,.gal-grid,.steps,.aval-fotos,.col-grid");grp.forEach(function(g){g.classList.remove("rv");[].forEach.call(g.children,function(c,i){c.classList.add("rv");c.style.setProperty("--d",Math.min(i,5)*70+"ms")})});
 var vs=document.querySelectorAll("video[data-src]");if("IntersectionObserver" in window){var vo=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;var p=v.play();if(p&&p.catch)p.catch(function(){})}else{v.pause()}})},{threshold:.4});vs.forEach(function(v){vo.observe(v)})}
 
 var b=document.querySelector('.burger'),n=document.getElementById('menu');
