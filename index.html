@@ -43,7 +43,7 @@ h1,h2,h3,.display{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight
 .btn{display:inline-flex;align-items:center;gap:.7rem;padding:.95rem 1.6rem;background:var(--o);color:#0a0a0a;font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:.85rem;border:2px solid var(--o);border-radius:var(--r)}
 .btn.ghost{background:transparent;color:var(--tx);border-color:#444}
 /* header */
-header{position:sticky;top:0;z-index:50;background:rgba(10,10,10,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:50;background:rgba(10,10,10,.88);backdrop-filter:blur(10px)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:1rem}
 .brand{display:flex;align-items:center;gap:.6rem}
 .brand img{height:40px;width:auto}
@@ -210,7 +210,6 @@ nav.open{animation:menuin .22s var(--ease-out)}
  .hero-grid{min-height:0;padding-top:min(78vw,370px)}
  .stats{grid-template-columns:repeat(2,1fr);row-gap:0;padding:0 0 .5rem}
  .stats li{padding:1.5rem 0}
- .stats li:nth-child(n+3){border-top:1px solid var(--line)}
  .sec-head,.about-grid{grid-template-columns:1fr}
  .cards,.steps{grid-template-columns:1fr}
  .card{min-height:380px}
