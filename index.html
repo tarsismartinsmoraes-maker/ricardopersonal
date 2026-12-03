@@ -191,6 +191,17 @@ summary{padding-block:.1rem}
 nav.open{animation:menuin .22s var(--ease-out)}
 @keyframes menuin{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 .ba{background:#0d0d0d;border-top:1px solid var(--line)}
+.aval-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.aval h2{font-size:clamp(2.2rem,4.6vw,3.4rem);margin:.6rem 0 1rem}
+.aval p{color:var(--mut);max-width:44ch;margin-bottom:1.2rem}
+.aval-list{list-style:none;display:grid;gap:.55rem;margin:0 0 1.8rem}
+.aval-list li{display:flex;gap:.7rem;align-items:baseline}
+.aval-list li:before{content:"";flex:none;width:.5rem;height:.5rem;background:var(--o);transform:rotate(45deg) translateY(-.1rem)}
+.aval-fotos{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.aval-fotos figure{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#141414}
+.aval-fotos img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;display:block}
+.aval-fotos figcaption{position:absolute;left:.6rem;bottom:.6rem;background:rgba(10,10,10,.78);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:.35rem .6rem;border-radius:6px;border-left:2px solid var(--o)}
+@media(max-width:900px){.aval-grid{grid-template-columns:1fr}.aval-fotos{gap:.5rem}.aval-fotos figcaption{font-size:.6rem;left:.35rem;bottom:.35rem;padding:.25rem .4rem;letter-spacing:.1em}}
 .ba-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem}
 .ba-grid figure{background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--line)}
 .ba-grid img{width:100%;height:auto;display:block}
@@ -369,6 +380,19 @@ nav ul{gap:1.6rem}
  </div>
 </section>
 
+<section id="avaliacao" class="aval">
+ <div class="wrap aval-grid">
+  <div class="rv">
+   <span class="eyebrow">Avaliação física</span>
+   <h2>Agende sua<br><span class="o">avaliação física.</span></h2>
+   <p>Antes de montar o seu treino, o Ricardo avalia sua postura e seu corpo de frente, de costas e de perfil. Assim o plano começa do ponto certo.</p>
+   <ul class="aval-list"><li>Análise postural completa</li><li>Medidas e composição corporal</li><li>Mobilidade e pontos de atenção</li><li>Objetivos e plano de evolução</li></ul>
+   <a class="btn" href="https://wa.me/5581992944104?text=Ol%C3%A1%20Ricardo%2C%20vim%20pelo%20site%20e%20quero%20agendar%20minha%20avalia%C3%A7%C3%A3o%20f%C3%ADsica." target="_blank" rel="noopener">Agendar avaliação <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="aval-fotos rv"><figure><img src="img/avaliacao-fisica-frente.webp" width="720" height="956" loading="lazy" decoding="async" alt="Avaliação física postural de frente com o personal trainer Ricardo Araujo em Caruaru"><figcaption>Frente</figcaption></figure><figure><img src="img/avaliacao-fisica-costas.webp" width="720" height="957" loading="lazy" decoding="async" alt="Avaliação física postural de costas"><figcaption>Costas</figcaption></figure><figure><img src="img/avaliacao-fisica-perfil.webp" width="720" height="957" loading="lazy" decoding="async" alt="Avaliação física postural de perfil"><figcaption>Perfil</figcaption></figure></div>
+ </div>
+</section>
+
 <section id="sobre" class="about">
  <div class="wrap about-grid">
   <div class="pic rv"><img src="img/ricardo-araujo-personal-trainer.webp" width="900" height="900" loading="lazy" decoding="async" alt="Ricardo Araujo, personal trainer em Caruaru, Pernambuco"><span class="raio" aria-hidden="true"></span></div>
@@ -437,7 +461,7 @@ nav ul{gap:1.6rem}
 <noscript><style>.rv{opacity:1;transform:none;filter:none}</style></noscript>
 <script>
 (function(){
-var grp=document.querySelectorAll(".cards,.ba-grid,.gal-grid,.steps");grp.forEach(function(g){g.classList.remove("rv");[].forEach.call(g.children,function(c,i){c.classList.add("rv");c.style.setProperty("--d",Math.min(i,5)*70+"ms")})});
+var grp=document.querySelectorAll(".cards,.ba-grid,.gal-grid,.steps,.aval-fotos");grp.forEach(function(g){g.classList.remove("rv");[].forEach.call(g.children,function(c,i){c.classList.add("rv");c.style.setProperty("--d",Math.min(i,5)*70+"ms")})});
 var vs=document.querySelectorAll("video[data-src]");if("IntersectionObserver" in window){var vo=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;var p=v.play();if(p&&p.catch)p.catch(function(){})}else{v.pause()}})},{threshold:.4});vs.forEach(function(v){vo.observe(v)})}
 
 var b=document.querySelector('.burger'),n=document.getElementById('menu');
