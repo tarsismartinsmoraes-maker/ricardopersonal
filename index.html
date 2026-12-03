@@ -207,7 +207,9 @@ nav.open{animation:menuin .22s var(--ease-out)}
  .hero-bg img{object-position:68% 12%}
  .hero-bg:after{background:linear-gradient(0deg,#0a0a0a 2%,rgba(10,10,10,.9) 14%,rgba(10,10,10,.68) 26%,rgba(10,10,10,.42) 40%,rgba(10,10,10,.2) 54%,rgba(10,10,10,.06) 66%,transparent 76%),linear-gradient(180deg,rgba(10,10,10,.5) 0,rgba(10,10,10,.16) 10%,transparent 22%)}
  .hero-grid{min-height:0;padding-top:min(78vw,370px)}
- .stats{grid-template-columns:repeat(2,1fr)}
+ .stats{grid-template-columns:repeat(2,1fr);row-gap:0;padding-top:0}
+ .stats li{padding:1.5rem 0}
+ .stats li:nth-child(n+3){border-top:1px solid var(--line)}
  .sec-head,.about-grid{grid-template-columns:1fr}
  .cards,.steps{grid-template-columns:1fr}
  .card{min-height:380px}
