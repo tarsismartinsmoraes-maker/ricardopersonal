@@ -218,9 +218,14 @@ nav.open{animation:menuin .22s var(--ease-out)}
  .card{min-height:380px}
  .about .pic{max-width:260px}
 }
+header .wrap{width:min(1320px,94%)}
+.brand{flex:none}
 nav a{white-space:nowrap}
-@media(max-width:1180px){nav ul{gap:1.1rem}nav a{font-size:.72rem;letter-spacing:.06em}}
-@media(max-width:1000px){
+nav ul{gap:1.6rem}
+.nav>.btn{white-space:nowrap;padding:.8rem 1.2rem;font-size:.78rem;flex:none}
+@media(max-width:1280px){nav ul{gap:1.1rem}nav a{font-size:.72rem;letter-spacing:.06em}}
+@media(max-width:1120px){.brand b{font-size:1.1rem}.nav>.btn{padding:.75rem 1rem}}
+@media(max-width:1060px){
  .burger{display:block}
  .nav{height:80px}
  .brand img{height:60px}
