@@ -44,9 +44,9 @@ h1,h2,h3,.display{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight
 .btn.ghost{background:transparent;color:var(--tx);border-color:#444}
 /* header */
 header{position:sticky;top:0;z-index:50;background:rgba(10,10,10,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:92px;gap:1rem}
+.nav{display:flex;align-items:center;justify-content:space-between;height:82px;gap:1rem}
 .brand{display:flex;align-items:center;gap:.6rem}
-.brand img{height:76px;width:auto;display:block;animation:glow 5s ease-out infinite}
+.brand img{height:60px;width:auto;display:block;animation:glow 5s ease-out infinite}
 .logo{position:relative;display:block;flex:none}
 .logo:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 40%,rgba(255,236,210,.95) 50%,transparent 60%) no-repeat;background-size:250% 100%;background-position:150% 0;-webkit-mask:url(img/logo-ricardo-araujo-transp.webp) center/100% 100% no-repeat;mask:url(img/logo-ricardo-araujo-transp.webp) center/100% 100% no-repeat;animation:raio 5s cubic-bezier(.23,1,.32,1) infinite;pointer-events:none}
 @keyframes raio{0%{background-position:150% 0}16%,100%{background-position:-50% 0}}
@@ -137,7 +137,7 @@ footer{border-top:1px solid var(--line);padding:2.5rem 0;color:var(--mut);font-s
 /* reveal */
 /* ===== polish (motion & detalhes) ===== */
 :root{--ease-out:cubic-bezier(.23,1,.32,1);--ease-io:cubic-bezier(.77,0,.175,1);interpolate-size:allow-keywords}
-html{scroll-behavior:smooth;scroll-padding-top:100px;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}
 body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;-webkit-tap-highlight-color:transparent}
 ::selection{background:var(--o);color:#0a0a0a}
 h1,h2,h3{text-wrap:balance}
@@ -228,7 +228,7 @@ nav ul{gap:1.6rem}
 @media(max-width:1060px){
  .burger{display:block}
  .nav{height:72px}
- .brand img{height:48px}
+ .brand img{height:42px}
  nav{position:absolute;left:0;right:0;top:72px;background:#0a0a0a;border-bottom:1px solid var(--line);display:none}
  nav.open{display:block}
  nav ul{flex-direction:column;gap:0;padding:.5rem 4%}
