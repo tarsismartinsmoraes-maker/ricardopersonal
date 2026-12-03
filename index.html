@@ -95,11 +95,9 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
 .card .more{display:inline-block;margin-top:.8rem;color:var(--o);font-weight:800;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase}
 /* about */
 .about{background:#0f0f0f;border-block:1px solid var(--line);overflow-x:clip}
-.fita{position:absolute;left:-10%;right:-10%;bottom:16%;z-index:2;transform:rotate(-7deg);background:var(--o);color:#0a0a0a;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.45);pointer-events:none}
-.fita div{display:flex;width:max-content;animation:fita 16s linear infinite}
-.fita span{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:clamp(.95rem,1.6vw,1.15rem);letter-spacing:.06em;line-height:1;padding:.6rem 0;white-space:nowrap}
-.fita span:after{content:"";display:inline-block;width:.42em;height:.42em;background:currentColor;transform:rotate(45deg);margin:0 1rem;vertical-align:.18em}
-@keyframes fita{to{transform:translateX(-50%)}}
+@property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
+.pic .raio{position:absolute;inset:0;z-index:2;border-radius:var(--r);padding:3px;pointer-events:none;background:conic-gradient(from var(--ang),transparent 0 62%,rgba(255,106,19,.6) 80%,#ffe9d6 96%,transparent 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);filter:drop-shadow(0 0 6px rgba(255,106,19,.9));animation:contorno 4s linear infinite}
+@keyframes contorno{to{--ang:360deg}}
 .about-grid{display:grid;grid-template-columns:.9fr 1.4fr;gap:clamp(2rem,5vw,4rem);align-items:center}
 .about .pic{position:relative;max-width:360px}
 .about .pic img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:var(--r);border:2px solid var(--o)}
@@ -372,7 +370,7 @@ nav ul{gap:1.6rem}
 
 <section id="sobre" class="about">
  <div class="wrap about-grid">
-  <div class="pic rv"><img src="img/ricardo-araujo-personal-trainer.webp" width="900" height="900" loading="lazy" decoding="async" alt="Ricardo Araujo, personal trainer em Caruaru, Pernambuco"><div class="fita" aria-hidden="true"><div><span>Personal trainer</span><span>Caruaru e região</span><span>CREF 023845-G/PE</span><span>Longevidade 60+</span><span>Alto rendimento</span><span>Online &amp; presencial</span><span>Personal trainer</span><span>Caruaru e região</span><span>CREF 023845-G/PE</span><span>Longevidade 60+</span><span>Alto rendimento</span><span>Online &amp; presencial</span></div></div></div>
+  <div class="pic rv"><img src="img/ricardo-araujo-personal-trainer.webp" width="900" height="900" loading="lazy" decoding="async" alt="Ricardo Araujo, personal trainer em Caruaru, Pernambuco"><span class="raio" aria-hidden="true"></span></div>
   <div class="rv">
    <span class="eyebrow">Sobre o treinador</span>
    <h2>Ricardo Araujo,<br><span class="o">personal trainer.</span></h2>
